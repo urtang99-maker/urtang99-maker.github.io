@@ -16,8 +16,8 @@
 
 ## 🔗 下載
 
-- **Google Play**: [連結到你的 Google Play 頁面](https://play.google.com/store/apps/details?id=你的AppID)
-- **Facebook 社群**: [連結到你的 Facebook 粉絲頁](https://facebook.com/你的粉絲頁)
+- **Google Play**: [連結到你的 Google Play 頁面](https://play.google.com/store/apps/details?id=com.urtang.urmemo&pcampaignid=web_share)
+- **Facebook 社群**: [連結到你的 Facebook 粉絲頁](https://www.facebook.com/profile.php?id=61589278172868)
 
 ---
 
@@ -27,6 +27,20 @@
 
 [在這裡貼上你的完整隱私政策文字，例如：]
 
-UR Memo 重視您的隱私。本 App 的所有筆記與備忘錄內容均僅儲存在您的裝置本地，不會上傳至雲端或外部伺服器。我們不會收集任何個人識別資訊，除非您主動透過聯絡 Email 與我們聯繫。本 App 不使用第三方▋
+UR Memo 重視您的隱私。本 App 的所有筆記與備忘錄內容均僅儲存在您的裝置本地，不會上傳至雲端或外部伺服器。我們不會收集任何個人識別資訊，除非您主動透過聯絡 Email 與我們聯繫。本 App 不使用第三方追蹤廣告，確保您的使用體驗乾淨且隱私。
+
+### 服務條款 (Terms of Service)
+
+[在這裡貼上你的服務條款文字，例如：]
+
+使用 UR Memo 即表示您同意本服務條款。本 App 僅供個人非商業使用。我們致力於提供穩定的服務，但不對因 App 停止營運或功能變更所導致的任何間接損失負責。
+
+---
+
+## 📧 聯絡我們
+
+如有任何問題或建議，請透過以下 Email 與我們聯繫：
+
+**Email**: support@urmemo.com
 
 # app-ads-txt
