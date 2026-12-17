@@ -27,6 +27,8 @@
 
 UR Memo 重視您的隱私。本 App 的所有筆記與備忘錄內容均僅儲存在您的裝置本地，不會上傳至雲端或外部伺服器。我們不會收集任何個人識別資訊，除非您主動透過聯絡 Email 與我們聯繫。本 App 不使用第三方追蹤廣告，確保您的使用體驗乾淨且隱私。
 
+詳細請見https://docs.google.com/document/d/1cLhBrpBQZxDwY3xGyTilAISEVq4Re_kU-0S6qIOMIuE/edit?usp=drive_link
+
 ### 服務條款 (Terms of Service)
 
 使用 UR Memo 即表示您同意本服務條款。本 App 僅供個人非商業使用。我們致力於提供穩定的服務，但不對因 App 停止營運或功能變更所導致的任何間接損失負責。
