@@ -41,6 +41,6 @@ UR Memo 重視您的隱私。本 App 的所有筆記與備忘錄內容均僅儲�
 
 如有任何問題或建議，請透過以下 Email 與我們聯繫：
 
-**Email**: support@urmemo.com
+**Email**: urtang99@gmail.com
 
 # app-ads-txt
